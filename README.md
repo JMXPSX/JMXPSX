@@ -19,8 +19,6 @@ Personal projects, tested with sample data. [See the details](https://jmxpsx.onl
 ## Code on GitHub
 
 - [talvori](https://github.com/JMXPSX/talvori): household finance app for iOS, Android and web (Expo, TypeScript, Supabase)
-- [AIChat](https://github.com/JMXPSX/AIChat): streaming chat app on a local Llama 3 model (Spring Boot, Ollama)
-- [mini-shopping-system-api](https://github.com/JMXPSX/mini-shopping-system-api): REST API with JWT auth and role-based access (Spring Boot)
 
 ## Tech
 
